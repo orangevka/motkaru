@@ -1078,3 +1078,46 @@ a.tag.orange-20:hover { filter: none; background-color: rgba(178, 146, 49, 0.46)
   .mtk-nav-menu { padding-top: 1.6em; padding-left: 20px; padding-right: 16px; }
   .mob-cases-toggle { padding-top: 8px; padding-right: 0; } /* padding-top ссылки здесь 8px; правое поле (16px) даёт само меню */
 }
+
+/* ══════════════════════════════════════════
+   Услуги: списки, колонка примеров, пояснения (Figma 753:4)
+   ══════════════════════════════════════════ */
+.svc-intro { display: flex; gap: 2em; align-items: flex-start; }
+.svc-text { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1em; }
+.svc-aside { flex: 0 0 22.125em; min-width: 0; display: flex; flex-direction: column; gap: 1.5em; }
+.svc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .4em; }
+.svc-list li { position: relative; margin: 0; padding-left: .9em; font-weight: 400; letter-spacing: inherit; }
+.svc-list li::before { content: "•"; position: absolute; left: 0; }
+.svc-note { margin: 0; font-family: 'Factor A', sans-serif; font-size: 1em; line-height: 130%; letter-spacing: 0; opacity: .8; }
+.service-description .svc-list, .service-description .svc-after { margin-top: .5rem; }
+
+@media screen and (min-width: 992px) {
+  #services .service-grid { margin-left: 8.5em; margin-right: 8.5em; }
+  #services .description-wrapper { padding-top: 6em; padding-bottom: 6em; }
+  #services .description-wrapper.services-desc { padding-top: 0; padding-bottom: 4em; }
+  #services .description-wrapper.bottom-0 { padding-bottom: 0; }
+  #services .description-wrapper .text-36 { font-size: 2.1875em; }
+  #services .info-block-2 { margin-top: 6em; padding-top: 3.5em; padding-bottom: 3.5em; }
+  #design-subscription .h3 { margin-bottom: .16em; line-height: 108%; }
+  #design-subscription .info-subtitle.crop { width: 65%; }
+  #design-subscription .info-description { margin-top: 2em; }
+  #design-subscription .text-22 { font-size: 1.375em; }
+  #services .service-main .service-container, #services .service-content { gap: 1.5em; }
+  #services .service-grid .h3 { line-height: 108%; }
+  #services :is(#branding, #product-design) .service-image { width: auto; }
+  #services :is(#branding, #product-design) .service-image .img { width: auto; height: 100%; max-width: none; }
+  :is(#branding, #product-design) + .service-wrap .h4 + .text-22 { margin-top: .5rem; }
+  #process .title-block { align-self: center; padding-top: 6em; }
+  #process .service-grid { gap: 2.75em; }
+}
+@media screen and (min-width: 1200px) { .svc-aside .tag { width: max-content; } }
+/* Ручные переносы строк из макета — только на полной ширине */
+@media screen and (max-width: 1439px) { .br-d { display: none; } }
+/* Подписка: текст не заходит под картинку справа */
+@media screen and (min-width: 768px) and (max-width: 991px) { #design-subscription .text-22 { max-width: 55%; } }
+@media screen and (min-width: 992px) and (max-width: 1439px) { #design-subscription :is(.info-subtitle.crop, .text-22) { width: 100%; max-width: calc(100vw - 625px); } }
+@media screen and (max-width: 1199px) {
+  .svc-intro { flex-direction: column; gap: 1.5em; }
+  .svc-text, .svc-aside { flex: none; width: 100%; }
+  .svc-aside { gap: 1em; }
+}

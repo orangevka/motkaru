@@ -53,6 +53,7 @@ document.querySelectorAll('.mob-cases-toggle').forEach(btn => {
 let hashSettleStop = null;
 function settleOnHash(targetId) {
   if (hashSettleStop) hashSettleStop();
+  if (document.querySelector('.sticky-tabs')) return; // «Услуги»: вкладки прокручивают сами, с отступом под панель
   let el = null;
   try { el = document.getElementById(typeof targetId === 'string' ? targetId : decodeURIComponent(location.hash.slice(1))); } catch (e) {}
   if (!el) return;

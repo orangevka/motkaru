@@ -1091,7 +1091,7 @@ a.tag.orange-20:hover { filter: none; background-color: rgba(178, 146, 49, 0.46)
 .svc-list li { position: relative; margin: 0; padding-left: .9em; font-weight: 400; letter-spacing: inherit; }
 .svc-list li::before { content: "•"; position: absolute; left: 0; }
 .svc-note { margin: 0; font-family: 'Factor A', sans-serif; font-size: 1em; line-height: 130%; letter-spacing: 0; opacity: .8; }
-.service-description .svc-list, .service-description .svc-note { margin-top: .5rem; }
+.service-description .svc-list, .service-description .svc-after { margin-top: .5rem; }
 
 @media screen and (min-width: 992px) {
   #services .service-grid { margin-left: 8.5em; margin-right: 8.5em; }
